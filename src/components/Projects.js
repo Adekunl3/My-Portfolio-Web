@@ -7,7 +7,7 @@ const services = [
     description:
       "I specialize in creating responsive and dynamic web applications using the latest technologies.",
     readMoreLink: "https://github.com/Adekunl3",
-    image: "/frontend dev.png"
+    image: "/images/frontend dev.png"
 
 
   },
@@ -17,7 +17,7 @@ const services = [
     description:
       "Proficient in Excel, SQL, and Power BI to turn data into actionable insights.",
     readMoreLink: "https://www.linkedin.com/posts/adebiyi-adekunle-581375235_datadna-datadna-builtwithzoomcharts-activity-7208449919907446784-6RZ6?utm_source=share&utm_medium=member_desktop",
-    image: "/Dashboard Market Campaign.png"
+    image: "/images/Dashboard Market Campaign.png"
   },
 ];
 
@@ -27,14 +27,14 @@ const works = [
     title: "Fidu.com",
     description: "Ecommerce Website (Work in Progress)...",
     link: "http://fidu-psi.vercel.app",
-    image: "/previewFidu.png" // Replace with the actual image path
+    image: "images/previewFidu.png" // Replace with the actual image path
   },
   {
     id: 2,
     title: "Jubileefarm.ng",
     description: "Agribusiness (live)...",
     link: "https://www.jubileefarm.ng",
-    image: "/jubillee.png"
+    image: "images/jubillee.png"
   },
 ];
 
