@@ -44,11 +44,12 @@ const Home = () => {
 
   return (
     <section id="home" className="p-8 flex flex-col items-center justify-center text-center min-h-screen bg-black text-white">
-      <div className="w-100 h-100 rounded-full overflow-hidden mb-8">
-        <img src="/Ade.png" alt="Profile" className="w-full h-full object-cover" />
-      </div>
+      <div className="w-32 h-32 md:w-64 md:h-64 rounded-full overflow-hidden mb-8">
+  <img src="/Ade.png" alt="Profile" className="w-full h-full object-cover" />
+</div>
+
       <div className='ms-2'>
-        <h1 className='text-6xl text-start pb-3'>Hi, welcome!</h1>
+        <h1 className='text-4xl text-start pb-3'>Hi, welcome!</h1>
       </div>
       <h1 className="text-4xl md:text-6xl font-bold mb-4">
         I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-orange-400">Adebiyi Adekunle</span>, a passionate
