@@ -16,7 +16,7 @@ const services = [
     title: "Freelance Data Analyst",
     description:
       "Proficient in Excel, SQL, and Power BI to turn data into actionable insights.",
-    readMoreLink: "https://www.linkedin.com/posts/adebiyi-adekunle-581375235_datadna-datadna-builtwithzoomcharts-activity-7208449919907446784-6RZ6?utm_source=share&utm_medium=member_desktop",
+    readMoreLink: "https://www.linkedin.com/posts/adebiyi-adekunl3_datadna-datadna-builtwithzoomcharts-activity-7208449919907446784-bpTl?utm_source=share&utm_medium=member_desktop",
     image: "/images/Dashboard Market Campaign.png"
   },
 ];
