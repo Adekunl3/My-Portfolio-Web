@@ -31,3 +31,5 @@ out/
 *.tmp
 
 .next/
+
+robots.txt
