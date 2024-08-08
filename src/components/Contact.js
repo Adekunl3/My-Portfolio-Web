@@ -22,7 +22,7 @@ export default function Contact() {
       message,
     };
 
-    emailjs.send('service_m7r43hf', 'template_xm565rj', templateParams, 'FapqSYZdC4mVrP9DJ')
+    emailjs.send('service_kpf9dut', 'template_2cbyga7', templateParams, 'kfagjT0HnfErlVYgM')
       .then((response) => {
         console.log('SUCCESS!', response.status, response.text);
         setSuccess(true);
@@ -35,15 +35,15 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative p-8 min-h-screen bg-black text-white flex flex-col items-center justify-center">
+    <section id="contact" className="relative flex flex-col items-center justify-center min-h-screen p-8 text-white bg-black">
         <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-purple-500 to-orange-500"></div>
-      <div className="container mx-auto flex flex-col lg:flex-row items-center lg:items-start">
-        <div className="lg:w-1/2 p-4">
-          <h2 className="text-6xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-orange-400">Let's talk</h2>
+      <div className="container flex flex-col items-center mx-auto lg:flex-row lg:items-start">
+        <div className="p-4 lg:w-1/2">
+          <h2 className="mb-4 text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-orange-400">Let's talk</h2>
           <p className="mb-4 text-xl">
             I'm currently available to take on new projects, so feel free to send me a message about anything that you want me to work on. You can contact anytime.
           </p>
-          <h1 className="text-4xl font-bold mt-16 mb-8">Contact Information</h1>
+          <h1 className="mt-16 mb-8 text-4xl font-bold">Contact Information</h1>
       <ul className="mb-4 space-y-2 text-xl">
         <li>
           <a href="mailto:adebiyiadekunle9@gmail.com" className="flex items-center">
@@ -67,10 +67,10 @@ export default function Contact() {
             <a href="https://github.com/Adekunl3" target="_blank" rel="noopener noreferrer" className="text-gray-500">GitHub</a>
           </div>
         </div>
-        <div className="lg:w-1/2 p-4">
+        <div className="p-4 lg:w-1/2">
           {success ? (
-            <div className="text-white font-bold">
-              <h2 className="text-4xl font-bold mb-4">Email Sent Successfully!</h2>
+            <div className="font-bold text-white">
+              <h2 className="mb-4 text-4xl font-bold">Email Sent Successfully!</h2>
               <p>Thank you for your time. I will get back to you shortly.</p>
               <button
                 onClick={() => window.location.href = '/'}
@@ -83,7 +83,7 @@ export default function Contact() {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="bg-gray-800 p-6 rounded-lg">
+            <form onSubmit={handleSubmit} className="p-6 bg-gray-800 rounded-lg">
               {error && <div className="text-red-500">{error}</div>}
               <div className="mb-4">
                 <label className="block mb-2">Full Name</label>
@@ -92,7 +92,7 @@ export default function Contact() {
                   name="fullName"
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
-                  className="w-full p-2 rounded bg-gray-900 text-white"
+                  className="w-full p-2 text-white bg-gray-900 rounded"
                   placeholder="Enter your name"
                   required
                 />
@@ -104,7 +104,7 @@ export default function Contact() {
                   name="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full p-2 rounded bg-gray-900 text-white"
+                  className="w-full p-2 text-white bg-gray-900 rounded"
                   placeholder="Enter your email"
                   required
                 />
@@ -115,13 +115,13 @@ export default function Contact() {
                   name="message"
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="w-full p-2 rounded bg-gray-900 text-white"
+                  className="w-full p-2 text-white bg-gray-900 rounded"
                   rows="4"
                   placeholder="Enter your message"
                   required
                 />
               </div>
-              <button type="submit" className="px-6 py-2 bg-gradient-to-r from-purple-500 to-orange-500 rounded-full text-white" disabled={isSubmitting}>
+              <button type="submit" className="px-6 py-2 text-white rounded-full bg-gradient-to-r from-purple-500 to-orange-500" disabled={isSubmitting}>
                 {isSubmitting ? 'Sending...' : 'Submit now'}
               </button>
             </form>
