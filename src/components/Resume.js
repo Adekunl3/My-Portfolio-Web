@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Resume = () => {
-  const resumeUrl = '/AdekunleCV portfolio.pdf'; // Path to your resume file
+  const resumeUrl = ''; // Path to your resume file
 
   const handlePreview = () => {
     window.open(resumeUrl, '_blank');
@@ -10,7 +10,7 @@ const Resume = () => {
   const handleDownload = () => {
     const link = document.createElement('a');
     link.href = resumeUrl;
-    link.download = 'resume.pdf'; // The name of the file to be downloaded
+    link.download = ''; // The name of the file to be downloaded
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
