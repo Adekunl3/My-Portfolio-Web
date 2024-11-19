@@ -43,22 +43,22 @@ const Home = () => {
   };
 
   return (
-    <section id="home" className="p-8 flex flex-col items-center justify-center text-center min-h-screen bg-black text-white">
-      <div className="w-32 h-32 md:w-64 md:h-64 rounded-full overflow-hidden mb-8">
-  <img src="/Ade.png" alt="Profile" className="w-full h-full object-cover" />
+    <section id="home" className="flex flex-col items-center justify-center min-h-screen p-8 text-center text-white bg-black">
+      <div className="w-32 h-32 mb-8 overflow-hidden rounded-full md:w-64 md:h-64">
+  <img src="/Ade.png" alt="Profile" className="object-cover w-full h-full" />
 </div>
 
       <div className='ms-2'>
-        <h1 className='text-4xl text-start pb-3'>Hi, welcome!</h1>
+        <h1 className='pb-3 text-4xl text-start'>Hi, welcome!</h1>
       </div>
-      <h1 className="text-4xl md:text-6xl font-bold mb-4">
+      <h1 className="mb-4 text-4xl font-bold md:text-6xl">
         I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-orange-400">Adebiyi Adekunle</span>, a passionate
-        frontend developer.
+        Software Developer.
       </h1>
-      <p className="text-lg md:text-xl mb-8">
+      <p className="mb-8 text-lg md:text-xl">
         I also freelance as a data analyst, leveraging opportunities in our dynamic world.
       </p>
-      <div className="flex space-x-4 pt-2">
+      <div className="flex pt-2 space-x-4">
         <button className="rounded-full bg-gradient-to-r from-purple-500 to-orange-500 relative flex h-[50px] w-40 items-center justify-center font-semibold overflow-hidden text-white shadow-2x1 transition-all before:absolute before:h-0 before:w-0 before:rounded-full before:bg-slate-600 before:duration-500 before:ease-out hover:before:h-56 hover:before:w-56">
           <span className="relative z-10">
             <a href="#contact">Contact me</a>

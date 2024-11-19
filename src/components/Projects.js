@@ -3,7 +3,7 @@ import React from "react";
 const services = [
   {
     id: 1,
-    title: "Front-End Developer",
+    title: "Software Developer",
     description:
       "I specialize in creating responsive and dynamic web applications using the latest technologies.",
     readMoreLink: "https://github.com/Adekunl3",
@@ -36,22 +36,29 @@ const works = [
     link: "https://www.jubileefarm.ng",
     image: "images/jubillee.png"
   },
+  {
+    id: 3,
+    title: "foodApp/Resturant",
+    description: "foodApp(ongoing)...",
+    link: "https://foodapp-tan.vercel.app/",
+    image: "images/foodApp.png"
+  },
 ];
 
 const Projects = () => {
   return (
-    <section id="projects" className="relative p-8 bg-black text-white">
+    <section id="projects" className="relative p-8 text-white bg-black">
       <div className="mx-auto max-w-fit">
-        <h1 className="text-4xl font-bold mb-8 text-center">My Services</h1>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 p-6">
+        <h1 className="mb-8 text-4xl font-bold text-center">My Services</h1>
+        <div className="grid grid-cols-1 gap-6 p-6 md:grid-cols-2">
           {services.map((service) => (
             <div
               key={service.id}
               className="p-6 border border-gray-700 rounded-lg"
             >
-                <img src={service.image} alt={service.title} className="mb-4 w-full h-48 object-cover rounded-md"/>
-              <h2 className="text-xl font-semibold mb-2">{service.title}</h2>
-              <p className="text-gray-400 mb-4 text-xl">{service.description}</p>
+                <img src={service.image} alt={service.title} className="object-cover w-full h-48 mb-4 rounded-md"/>
+              <h2 className="mb-2 text-xl font-semibold">{service.title}</h2>
+              <p className="mb-4 text-xl text-gray-400">{service.description}</p>
               <a
                 href={service.readMoreLink}
                 className="text-purple-500 hover:underline"
@@ -61,16 +68,16 @@ const Projects = () => {
             </div>
           ))}
         </div>
-        <h1 className="text-4xl font-bold mt-16 mb-8 text-center">My Works</h1>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <h1 className="mt-16 mb-8 text-4xl font-bold text-center">My Works</h1>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {works.map((work) => (
             <div
               key={work.id}
               className="p-6 border border-gray-700 rounded-md"
             >
-                <img src={work.image} alt={work.title} className="mb-4 w-full h-48 object-cover rounded-md"/>
-              <h2 className="text-xl font-semibold mb-2">{work.title}</h2>
-              <p className="text-gray-400 mb-4">{work.description}</p>
+                <img src={work.image} alt={work.title} className="object-cover w-full h-48 mb-4 rounded-md"/>
+              <h2 className="mb-2 text-xl font-semibold">{work.title}</h2>
+              <p className="mb-4 text-gray-400">{work.description}</p>
               <a href={work.link} className="text-purple-500 hover:underline">
                 View Project →
               </a>
