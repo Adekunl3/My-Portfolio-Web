@@ -41,7 +41,7 @@ const works = [
     title: "foodApp/Resturant",
     description: "foodApp(ongoing)...",
     link: "https://foodapp-tan.vercel.app/",
-    image: "images/foodApp.png"
+    image: "/images/foodPreview.png"
   },
 ];
 
