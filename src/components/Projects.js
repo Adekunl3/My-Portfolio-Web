@@ -25,9 +25,9 @@ const works = [
   {
     id: 1,
     title: "Fidu.com",
-    description: "Ecommerce Website (Work in Progress)...",
-    link: "http://fidu-psi.vercel.app",
-    image: "images/previewFidu.png" // Replace with the actual image path
+    description: "Ecommerce Website (Live)...",
+    link: "https://www.fidu.com.ng",
+    image: "images/previewFidu.png" 
   },
   {
     id: 2,
