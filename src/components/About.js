@@ -96,3 +96,23 @@ const About = () => {
 };
 
 export default About;
+
+
+
+
+    // const templateParams = {
+    //   from_name: fullName,
+    //   from_email: email,
+    //   message,
+    // };
+
+    // emailjs.send('service_m7r43hf', 'template_2cbyga7', templateParams, 'ajsT_XXchwdejDx4P')
+    //   .then((response) => {
+    //     console.log('SUCCESS!', response.status, response.text);
+    //     setSuccess(true);
+    //     setIsSubmitting(false);
+    //   }, (err) => {
+    //     console.error('FAILED...', err);
+    //     setError(`Failed to send your message. Error: ${err.text}`);
+    //     setIsSubmitting(false);
+    //   });

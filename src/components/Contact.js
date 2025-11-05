@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from 'react';
-import emailjs from 'emailjs-com';
 import { MdEmail, MdPhone, MdLocationOn } from 'react-icons/md';
 
 export default function Contact() {
@@ -15,23 +14,38 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setError('');
 
-    const templateParams = {
-      from_name: fullName,
-      from_email: email,
-      message,
-    };
-
-    emailjs.send('service_kpf9dut', 'template_2cbyga7', templateParams, 'kfagjT0HnfErlVYgM')
-      .then((response) => {
-        console.log('SUCCESS!', response.status, response.text);
-        setSuccess(true);
-        setIsSubmitting(false);
-      }, (err) => {
-        console.error('FAILED...', err);
-        setError(`Failed to send your message. Error: ${err.text}`);
-        setIsSubmitting(false);
+    try {
+      const response = await fetch("https://formspree.io/f/mzzkvkje", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name: fullName,
+          email: email,
+          message: message,
+          _replyto: email,
+          _subject: `Contact Form: Message from ${fullName}`,
+        }),
       });
+
+      if (response.ok) {
+        setSuccess(true);
+        setFullName('');
+        setEmail('');
+        setMessage('');
+      } else {
+        const data = await response.json();
+        throw new Error(data.error || 'Failed to send message');
+      }
+    } catch (err) {
+      setError(err.message || 'Failed to send message. Please try again.');
+      console.error('Error:', err);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -70,8 +84,9 @@ export default function Contact() {
         <div className="p-4 lg:w-1/2">
           {success ? (
             <div className="font-bold text-white">
-              <h2 className="mb-4 text-4xl font-bold">Email Sent Successfully!</h2>
-              <p>Thank you for your time. I will get back to you shortly.</p>
+              <h2 className="mb-4 text-4xl font-bold">Message Sent Successfully!</h2>
+              <p className="mb-2">Thank you for your message. I will get back to you shortly.</p>
+              <p className="mb-4 text-sm">You should receive a confirmation email at {email}. Please check your inbox (and spam folder).</p>
               <button
                 onClick={() => window.location.href = '/'}
                 className="rounded-full bg-slate-500 relative flex h-[50px] w-40 items-center justify-center font-semibold
