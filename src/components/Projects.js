@@ -5,7 +5,7 @@ const services = [
     id: 1,
     title: "Software Developer",
     description:
-      "I specialize in creating responsive and dynamic web applications using the latest technologies.",
+      "ERP | React | Nextjs",
     readMoreLink: "https://github.com/Adekunl3",
     image: "/images/frontend dev.png"
 
@@ -13,11 +13,11 @@ const services = [
   },
   {
     id: 2,
-    title: "Freelance Data Analyst",
+    title: "Backend Developer",
     description:
-      "Proficient in Excel, SQL, and Power BI to turn data into actionable insights.",
-    readMoreLink: "https://www.linkedin.com/posts/adebiyi-adekunl3_datadna-datadna-builtwithzoomcharts-activity-7208449919907446784-bpTl?utm_source=share&utm_medium=member_desktop",
-    image: "/images/Dashboard Market Campaign.png"
+      ".NET |C# | SQL",
+    readMoreLink: "https://github.com/adekunleGenfinancial",
+    image: "/images/Backend.png"
   },
 ];
 
@@ -31,10 +31,10 @@ const works = [
   },
   {
     id: 2,
-    title: "Jubileefarm.ng",
-    description: "Agribusiness (live)...",
-    link: "https://www.jubileefarm.ng",
-    image: "images/jubillee.png"
+    title: "ERP",
+    description: "Power Enterprise",
+    link: "https://www.powersoft-solutions.com/",
+    image: "images/ERP.png"
   },
   {
     id: 3,
@@ -42,6 +42,13 @@ const works = [
     description: "foodApp(ongoing)...",
     link: "https://foodapp-tan.vercel.app/",
     image: "/images/foodPreview.png"
+  },
+  {
+    id: 3,
+    title: "Investment App | Vantar",
+    description: "Invest| Buy | Sell US Stock",
+    link: "https://vantar.co",
+    image: "/images/VantarIMG.png"
   },
 ];
 
