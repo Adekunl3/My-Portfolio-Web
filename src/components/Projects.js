@@ -32,7 +32,7 @@ const works = [
   {
     id: 2,
     title: "ERP",
-    description: "Power Enterprise",
+    description: "Power Enterprise ERP",
     link: "https://www.powersoft-solutions.com/",
     image: "images/ERP.png"
   },
