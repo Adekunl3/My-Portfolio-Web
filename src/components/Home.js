@@ -56,7 +56,7 @@ const Home = () => {
         Software Developer.
       </h1>
       <p className="mb-8 text-lg md:text-xl">
-        leveraging opportunities in our dynamic world.
+        leveraging opportunities in our dynamic world.  
       </p>
       <div className="flex pt-2 space-x-4">
         <button className="rounded-full bg-gradient-to-r from-purple-500 to-orange-500 relative flex h-[50px] w-40 items-center justify-center font-semibold overflow-hidden text-white shadow-2x1 transition-all before:absolute before:h-0 before:w-0 before:rounded-full before:bg-slate-600 before:duration-500 before:ease-out hover:before:h-56 hover:before:w-56">
