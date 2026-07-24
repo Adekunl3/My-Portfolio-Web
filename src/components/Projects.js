@@ -22,13 +22,21 @@ const services = [
 ];
 
 const works = [
+  // {
+  //   id: 1,
+  //   title: "Fidu.com",
+  //   description: "Ecommerce Website (Live)...",
+  //   link: "https://www.fidu.com.ng",
+  //   image: "images/previewFidu.png" 
+  // },
   {
     id: 1,
-    title: "Fidu.com",
-    description: "Ecommerce Website (Live)...",
-    link: "https://www.fidu.com.ng",
-    image: "images/previewFidu.png" 
+    title: "Farm Website | Order Online",
+    description: "HiTech Farmers (Live)...",
+    link: "https://www.hitechfarmers.ng/",
+    image: "images/image.png" 
   },
+  
   {
     id: 2,
     title: "ERP",
@@ -46,7 +54,7 @@ const works = [
   {
     id: 3,
     title: "Investment App | Vantar",
-    description: "Invest| Buy | Sell US Stock",
+    description: "Invest | Buy | Sell US Stock",
     link: "https://vantar.co",
     image: "/images/VantarIMG.png"
   },
