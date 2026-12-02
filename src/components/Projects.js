@@ -58,6 +58,13 @@ const works = [
     link: "https://vantar.co",
     image: "/images/VantarIMG.png"
   },
+  {
+    id: 4,
+    title: "HMO App",
+    description: "PowerHMO",
+    link: "http://hmo.powersoftrd.com",
+    image: "/images/image copy.png"
+  },
 ];
 
 const Projects = () => {
