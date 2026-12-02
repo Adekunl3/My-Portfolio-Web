@@ -41,7 +41,7 @@ const works = [
     id: 2,
     title: "ERP",
     description: "Power Enterprise ERP",
-    link: "https://www.powersoft-solutions.com/",
+    link: "https://erp.powersoftrd.com",
     image: "images/ERP.png"
   },
   {
